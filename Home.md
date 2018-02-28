@@ -1,4 +1,4 @@
-##How to use:
+## How to use:
 
 > This lib requires LCID (Locale Code IDentifier) property of your ASP application before use.  
 > You can do this by setting >the LCID in one of the following ways:  
