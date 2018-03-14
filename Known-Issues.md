@@ -1,6 +1,6 @@
 ## Multidimensional arrays
 
-This tool currently only supports up to bidimensional arrays. Multidimensional arrays with more than 2 dimensions are not supported and will canse the parsing to fail.
+This tool currently only supports up to bidimensional arrays. Multidimensional arrays with more than 2 dimensions are not supported and will cause the parsing to fail.
 
 ## Timezones
 
