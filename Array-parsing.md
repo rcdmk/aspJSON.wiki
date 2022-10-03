@@ -27,7 +27,7 @@ For array properties, we can use the same strategy as above, setting the array r
 <%
 Set json = new jsonObject
 
-jsonStr = "[{""name"":""item 1""},{""name"":""item 2""}]" ' VBS escapes double quotes with double quotes
+jsonStr = "{""list"":[{""name"":""item 1""},{""name"":""item 2""}]}" ' VBS escapes double quotes with double quotes
 json.Parse(jsonStr) ' we don't need to set objects to new variables if the string is not an array
 
 ' setting to another variable
